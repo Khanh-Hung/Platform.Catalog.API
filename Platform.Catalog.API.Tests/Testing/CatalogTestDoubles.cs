@@ -165,7 +165,7 @@ internal static class CatalogFixtures
 {
     public static CategoryModel CreateCategoryModel(Guid? id = null, string name = "Books", CategoryStatus status = CategoryStatus.Active)
     {
-        return new CategoryModel(id ?? Guid.NewGuid())
+        return new CategoryModel(id ?? Guid.CreateVersion7())
         {
             Name = name,
             Status = status
@@ -182,7 +182,7 @@ internal static class CatalogFixtures
         bool withCoverImage = false,
         string? createdBy = "creator-user")
     {
-        var productId = id ?? Guid.NewGuid();
+        var productId = id ?? Guid.CreateVersion7();
         var model = new ProductModel(productId)
         {
             Title = "Domain-Driven Design",
@@ -191,7 +191,7 @@ internal static class CatalogFixtures
             Stock = stock,
             CategoryId = category.Id,
             Category = category,
-            StoreId = storeId ?? Guid.NewGuid(),
+            StoreId = storeId ?? Guid.CreateVersion7(),
             Status = status,
             MediaFiles = []
         };
@@ -216,7 +216,7 @@ internal static class CatalogFixtures
         {
             model.CoverImage = new ProductCoverImageModel
             {
-                Id = Guid.NewGuid(),
+                Id = Guid.CreateVersion7(),
                 ProductId = productId,
                 BlobName = "cover.jpg",
                 ContainerName = "catalog-cover",

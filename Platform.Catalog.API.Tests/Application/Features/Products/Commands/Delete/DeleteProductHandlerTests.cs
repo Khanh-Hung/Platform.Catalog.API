@@ -20,7 +20,7 @@ public sealed class DeleteProductHandlerTests
         unitOfWork.RegisterRepository(productRepository);
         var handler = new DeleteProductHandler(
             unitOfWork,
-            new FakeCurrentUserProvider { CurrentUserId = Guid.NewGuid().ToString() },
+            new FakeCurrentUserProvider { CurrentUserId = Guid.CreateVersion7().ToString() },
             new FakeBlobService(),
             new FakeStorePolicyService
             {
@@ -48,7 +48,7 @@ public sealed class DeleteProductHandlerTests
         unitOfWork.RegisterRepository(productRepository);
         var handler = new DeleteProductHandler(
             unitOfWork,
-            new FakeCurrentUserProvider { CurrentUserId = Guid.NewGuid().ToString() },
+            new FakeCurrentUserProvider { CurrentUserId = Guid.CreateVersion7().ToString() },
             new FakeBlobService(),
             new FakeStorePolicyService
             {

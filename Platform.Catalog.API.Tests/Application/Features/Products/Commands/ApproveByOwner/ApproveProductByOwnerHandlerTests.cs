@@ -30,7 +30,7 @@ public sealed class ApproveProductByOwnerHandlerTests
                     Action = OwnerStoreApprovalPolicyAction.MovePendingOwnerReview
                 }
             },
-            new FakeUserContext { UserId = Guid.NewGuid() });
+            new FakeUserContext { UserId = Guid.CreateVersion7() });
 
         var result = await handler.Handle(new ApproveProductByOwnerCommand(product.Id), CancellationToken.None);
 
@@ -57,7 +57,7 @@ public sealed class ApproveProductByOwnerHandlerTests
                     Action = OwnerStoreApprovalPolicyAction.ForbiddenOwnerOnlyApprove
                 }
             },
-            new FakeUserContext { UserId = Guid.NewGuid() });
+            new FakeUserContext { UserId = Guid.CreateVersion7() });
 
         var result = await handler.Handle(new ApproveProductByOwnerCommand(product.Id), CancellationToken.None);
 

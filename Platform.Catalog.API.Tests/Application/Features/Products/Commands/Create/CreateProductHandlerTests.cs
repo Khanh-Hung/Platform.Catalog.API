@@ -22,7 +22,7 @@ public sealed class CreateProductHandlerTests
             new FakeBlobService(),
             new FakeStorePolicyService());
 
-        var result = await handler.Handle(new CreateProductCommand(CreateRequest(Guid.NewGuid())), CancellationToken.None);
+        var result = await handler.Handle(new CreateProductCommand(CreateRequest(Guid.CreateVersion7())), CancellationToken.None);
 
         Assert.False(result.IsSuccess);
         Assert.Equal(StatusCodes.Status401Unauthorized, result.StatusCode);
@@ -39,7 +39,7 @@ public sealed class CreateProductHandlerTests
         unitOfWork.RegisterRepository(productRepository);
         var handler = new CreateProductHandler(
             unitOfWork,
-            new FakeCurrentUserProvider { CurrentUserId = Guid.NewGuid().ToString() },
+            new FakeCurrentUserProvider { CurrentUserId = Guid.CreateVersion7().ToString() },
             new FakeBlobService(),
             new FakeStorePolicyService
             {
@@ -65,10 +65,10 @@ public sealed class CreateProductHandlerTests
         var unitOfWork = new FakeUnitOfWork();
         unitOfWork.RegisterRepository(categoryRepository);
         unitOfWork.RegisterRepository(productRepository);
-        var storeId = Guid.NewGuid();
+        var storeId = Guid.CreateVersion7();
         var handler = new CreateProductHandler(
             unitOfWork,
-            new FakeCurrentUserProvider { CurrentUserId = Guid.NewGuid().ToString() },
+            new FakeCurrentUserProvider { CurrentUserId = Guid.CreateVersion7().ToString() },
             new FakeBlobService(),
             new FakeStorePolicyService
             {
