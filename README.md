@@ -16,6 +16,10 @@
 - [x] `DELETE /api/catalog/manage/products/{id}` - `Platform.MerchantUI/src/features/store/queries/store-product-manage-queries.ts`
 - [x] `POST /api/catalog/manage/products/{id}/approvals/owner` - `Platform.MerchantUI/src/features/store/queries/store-product-manage-queries.ts`
 - [x] `GET /api/catalog/manage/stores/me/products/pending-owner-review` - `Platform.MerchantUI/src/features/store/queries/store-product-manage-queries.ts`
+- [x] `GET /api/catalog/manage/products/{id}/upload-authorization` - `Platform.ProductCoverUpload.Function/Services/CatalogApiClient.cs`, `Platform.ProductMediaUpload.Function/Services/CatalogApiClient.cs`
+- [x] `PUT /api/catalog/manage/products/{id}/cover` - `Platform.ProductCoverUpload.Function/Services/CatalogApiClient.cs`
+- [x] `PUT /api/catalog/manage/products/{id}/medias` - `Platform.ProductMediaUpload.Function/Services/CatalogApiClient.cs`
+
 
 ## Admin
 
