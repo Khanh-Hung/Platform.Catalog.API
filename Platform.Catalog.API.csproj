@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk.Web">
 
   <PropertyGroup>
-    <TargetFramework>net8.0</TargetFramework>
+    <TargetFramework>net10.0</TargetFramework>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
@@ -11,21 +11,15 @@
     <PackageReference Include="Grpc.AspNetCore" Version="2.66.0" />
     <PackageReference Include="Grpc.Net.ClientFactory" Version="2.66.0" />
     <PackageReference Include="Grpc.Tools" Version="2.66.0" PrivateAssets="all" />
-    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="8.0.0" />
-    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="8.0.27" PrivateAssets="all" />
-    <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="8.0.11" />
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.0" PrivateAssets="all" />
+    <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="10.0.0" />
   </ItemGroup>
 
   <ItemGroup>
-    <Protobuf Include="..\Platform.Contracts\Protos\Common\common.proto"
-              GrpcServices="None"
-              AdditionalImportDirs="..\Platform.Contracts\Protos" />
-    <Protobuf Include="..\Platform.Contracts\Protos\Catalog\catalog_integration.proto"
-              GrpcServices="Server"
-              AdditionalImportDirs="..\Platform.Contracts\Protos" />
-    <Protobuf Include="..\Platform.Contracts\Protos\Store\store_integration.proto"
-              GrpcServices="Client"
-              AdditionalImportDirs="..\Platform.Contracts\Protos" />
+    <Protobuf Include="..\Platform.Contracts\Protos\Common\common.proto" GrpcServices="None" AdditionalImportDirs="..\Platform.Contracts\Protos" />
+    <Protobuf Include="..\Platform.Contracts\Protos\Catalog\catalog_integration.proto" GrpcServices="Server" AdditionalImportDirs="..\Platform.Contracts\Protos" />
+    <Protobuf Include="..\Platform.Contracts\Protos\Store\store_integration.proto" GrpcServices="Client" AdditionalImportDirs="..\Platform.Contracts\Protos" />
   </ItemGroup>
 
   <ItemGroup>
@@ -39,8 +33,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Compile Include="..\Platform.Contracts\Grpc\ResponseStatusExtensions.cs"
-             Link="Grpc\ResponseStatusExtensions.cs" />
+    <Compile Include="..\Platform.Contracts\Grpc\ResponseStatusExtensions.cs" Link="Grpc\ResponseStatusExtensions.cs" />
   </ItemGroup>
 
 </Project>
