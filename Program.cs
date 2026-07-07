@@ -27,3 +27,5 @@ app.MapControllers();
 app.MapGrpcService<CatalogIntegrationService>();
 
 app.Run();
+
+// Trigger CI rebuild due to Platform.Api OpenApi dependency upgrade
