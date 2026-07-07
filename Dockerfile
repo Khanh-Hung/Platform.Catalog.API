@@ -8,7 +8,6 @@ COPY ["Platform.Domain/Platform.Domain.csproj", "Platform.Domain/"]
 COPY ["Platform.BuildingBlocks/Platform.BuildingBlocks.csproj", "Platform.BuildingBlocks/"]
 COPY ["Platform.Contracts/Platform.Contracts.csproj", "Platform.Contracts/"]
 COPY ["Platform.Infrastructure/Platform.Infrastructure.csproj", "Platform.Infrastructure/"]
-COPY ["Platform.SharedKernel/Platform.SharedKernel.csproj", "Platform.SharedKernel/"]
 COPY ["Platform.SystemContext/Platform.SystemContext.csproj", "Platform.SystemContext/"]
 
 RUN dotnet restore "Platform.Catalog.API/Platform.Catalog.API.csproj"
@@ -20,7 +19,6 @@ COPY ["Platform.Domain/", "Platform.Domain/"]
 COPY ["Platform.BuildingBlocks/", "Platform.BuildingBlocks/"]
 COPY ["Platform.Contracts/", "Platform.Contracts/"]
 COPY ["Platform.Infrastructure/", "Platform.Infrastructure/"]
-COPY ["Platform.SharedKernel/", "Platform.SharedKernel/"]
 COPY ["Platform.SystemContext/", "Platform.SystemContext/"]
 
 WORKDIR "/src/Platform.Catalog.API"
