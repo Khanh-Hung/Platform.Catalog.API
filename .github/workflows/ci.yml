@@ -23,6 +23,6 @@ jobs:
     with:
       project_path: 'Platform.Catalog.sln'
       test_path: 'Platform.Catalog.API.Tests/Platform.Catalog.API.Tests.csproj'
-      dependencies: 'Platform-System/Platform.Api,Platform-System/Platform.BuildingBlocks,Platform-System/Platform.Domain,Platform-System/Platform.Infrastructure,Platform-System/Platform.SystemContext,Platform-System/Platform.Application,Platform-System/Platform.SharedKernel,Platform-System/Platform.Contracts'
+      dependencies: 'Platform-System/Platform.Api,Platform-System/Platform.BuildingBlocks,Platform-System/Platform.Domain,Platform-System/Platform.Infrastructure,Platform-System/Platform.SystemContext,Platform-System/Platform.Application,Platform-System/Platform.Contracts'
       push_image: true
       image_name: platform-catalog-api
