@@ -17,6 +17,8 @@ namespace Platform.Catalog.API.Infrastructure.Data
         public DbSet<ProductMediaModel> ProductMedias { get; set; }
         public DbSet<ProductCoverImageModel> ProductCoverImages { get; set; }
         public DbSet<StockAdjustmentOperationModel> StockAdjustmentOperations { get; set; }
+        public DbSet<OutboxMessageModel> OutboxMessages { get; set; }
+        public DbSet<StockConsumerRetryMessageModel> StockConsumerRetryMessages { get; set; }
         protected override void ConfigureConventions(ModelConfigurationBuilder configurationBuilder)
         {
             configurationBuilder.Properties<Enum>()
@@ -31,6 +33,18 @@ namespace Platform.Catalog.API.Infrastructure.Data
             modelBuilder.Entity<StockAdjustmentOperationModel>()
                 .HasIndex(x => x.OperationId)
                 .IsUnique();
+            modelBuilder.Entity<OutboxMessageModel>()
+                .HasIndex(x => x.ProcessedAt);
+            modelBuilder.Entity<OutboxMessageModel>()
+                .HasIndex(x => x.NextRetryAt);
+            modelBuilder.Entity<StockConsumerRetryMessageModel>()
+                .HasIndex(x => x.NextAttemptAt);
+            modelBuilder.Entity<StockConsumerRetryMessageModel>()
+                .HasIndex(x => new { x.MessageId, x.ConsumerGroup })
+                .IsUnique();
+            modelBuilder.Entity<StockConsumerRetryMessageModel>()
+                .Property(x => x.Payload)
+                .HasColumnType("text");
         }
     }
 }
