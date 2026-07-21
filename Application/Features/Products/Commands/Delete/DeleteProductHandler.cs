@@ -1,18 +1,18 @@
-using Platform.Application.Abstractions.Data;
-using Platform.Application.Abstractions.Storage;
-using Platform.Application.Messaging;
-using Platform.BuildingBlocks.Abstractions;
+using Application.Abstractions.Data;
+using Application.Abstractions.Storage;
+using Application.Messaging;
+using BuildingBlocks.Abstractions;
 using Microsoft.AspNetCore.Http;
-using Platform.BuildingBlocks.Responses;
-using Platform.Catalog.API.Application.Abstractions.Stores;
-using Platform.Catalog.API.Application.Features.ProductCoverImages.Responses;
-using Platform.Catalog.API.Application.Features.ProductCoverImages.Shared;
-using Platform.Catalog.API.Application.Features.Products.Mappers;
-using Platform.Catalog.API.Application.Features.Products.Responses;
-using Platform.Catalog.API.Domain.Enums;
-using Platform.Catalog.API.Infrastructure.Persistence.Models;
+using BuildingBlocks.Responses;
+using Catalog.API.Application.Abstractions.Stores;
+using Catalog.API.Application.Features.ProductCoverImages.Responses;
+using Catalog.API.Application.Features.ProductCoverImages.Shared;
+using Catalog.API.Application.Features.Products.Mappers;
+using Catalog.API.Application.Features.Products.Responses;
+using Catalog.API.Domain.Enums;
+using Catalog.API.Infrastructure.Persistence.Models;
 
-namespace Platform.Catalog.API.Application.Features.Products.Commands.Delete;
+namespace Catalog.API.Application.Features.Products.Commands.Delete;
 
 public sealed class DeleteProductHandler : ICommandHandler<DeleteProductCommand, ProductResponse>
 {

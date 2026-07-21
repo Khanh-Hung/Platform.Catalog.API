@@ -1,6 +1,6 @@
-using Platform.Catalog.API.Domain.Enums;
+using Catalog.API.Domain.Enums;
 
-namespace Platform.Catalog.API.Application.Features.ProductMedias.Responses;
+namespace Catalog.API.Application.Features.ProductMedias.Responses;
 
 public sealed class ProductMediaResponse
 {

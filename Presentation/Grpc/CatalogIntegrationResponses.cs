@@ -1,7 +1,7 @@
-using Platform.Common.Grpc;
-using Platform.Catalog.Grpc;
+using Common.Grpc;
+using Catalog.Grpc;
 
-namespace Platform.Catalog.API.Presentation.Grpc;
+namespace Catalog.API.Presentation.Grpc;
 
 public static class CatalogIntegrationResponses
 {

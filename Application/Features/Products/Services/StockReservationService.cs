@@ -1,10 +1,10 @@
-using Platform.Application.Abstractions.Data;
-using Platform.Catalog.API.Application.Features.Products.Mappers;
-using Platform.Catalog.API.Domain.Enums;
-using Platform.Catalog.API.Infrastructure.Persistence.Models;
-using Platform.Contracts.Messages.Stocks;
+using Application.Abstractions.Data;
+using Catalog.API.Application.Features.Products.Mappers;
+using Catalog.API.Domain.Enums;
+using Catalog.API.Infrastructure.Persistence.Models;
+using Contracts.Messages.Stocks;
 
-namespace Platform.Catalog.API.Application.Features.Products.Services;
+namespace Catalog.API.Application.Features.Products.Services;
 
 public sealed class StockReservationService
 {

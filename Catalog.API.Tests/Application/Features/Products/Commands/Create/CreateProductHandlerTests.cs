@@ -1,12 +1,12 @@
 using Microsoft.AspNetCore.Http;
-using Platform.Catalog.API.Application.Abstractions.Stores;
-using Platform.Catalog.API.Application.Features.Products.Commands.Create;
-using Platform.Catalog.API.Domain.Enums;
-using Platform.Catalog.API.Infrastructure.Persistence.Models;
-using Platform.Catalog.API.Tests.Testing;
+using Catalog.API.Application.Abstractions.Stores;
+using Catalog.API.Application.Features.Products.Commands.Create;
+using Catalog.API.Domain.Enums;
+using Catalog.API.Infrastructure.Persistence.Models;
+using Catalog.API.Tests.Testing;
 using Xunit;
 
-namespace Platform.Catalog.API.Tests.Application.Features.Products.Commands.Create;
+namespace Catalog.API.Tests.Application.Features.Products.Commands.Create;
 
 public sealed class CreateProductHandlerTests
 {

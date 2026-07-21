@@ -1,14 +1,14 @@
 using System.Linq.Expressions;
-using Platform.Application.Abstractions.Data;
-using Platform.Application.Abstractions.Storage;
-using Platform.Application.Messaging;
-using Platform.BuildingBlocks.Responses;
-using Platform.Catalog.API.Application.Features.ProductMedias.Mappers;
-using Platform.Catalog.API.Application.Features.ProductMedias.Responses;
-using Platform.Catalog.API.Application.Features.ProductMedias.Shared;
-using Platform.Catalog.API.Infrastructure.Persistence.Models;
+using Application.Abstractions.Data;
+using Application.Abstractions.Storage;
+using Application.Messaging;
+using BuildingBlocks.Responses;
+using Catalog.API.Application.Features.ProductMedias.Mappers;
+using Catalog.API.Application.Features.ProductMedias.Responses;
+using Catalog.API.Application.Features.ProductMedias.Shared;
+using Catalog.API.Infrastructure.Persistence.Models;
 
-namespace Platform.Catalog.API.Application.Features.ProductMedias.Queries.GetAll;
+namespace Catalog.API.Application.Features.ProductMedias.Queries.GetAll;
 
 public sealed class GetAllProductMediasHandler : IQueryHandler<GetAllProductMediasQuery, PagedResult<ProductMediaResponse>>
 {

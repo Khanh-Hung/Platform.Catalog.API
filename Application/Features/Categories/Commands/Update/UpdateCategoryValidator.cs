@@ -1,6 +1,6 @@
 using FluentValidation;
 
-namespace Platform.Catalog.API.Application.Features.Categories.Commands.Update;
+namespace Catalog.API.Application.Features.Categories.Commands.Update;
 
 public sealed class UpdateCategoryValidator : AbstractValidator<UpdateCategoryCommand>
 {

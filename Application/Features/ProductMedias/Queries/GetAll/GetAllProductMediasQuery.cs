@@ -1,9 +1,9 @@
-using Platform.Application.Messaging;
-using Platform.BuildingBlocks.Requests;
-using Platform.BuildingBlocks.Responses;
-using Platform.Catalog.API.Application.Features.ProductMedias.Responses;
+using Application.Messaging;
+using BuildingBlocks.Requests;
+using BuildingBlocks.Responses;
+using Catalog.API.Application.Features.ProductMedias.Responses;
 
-namespace Platform.Catalog.API.Application.Features.ProductMedias.Queries.GetAll;
+namespace Catalog.API.Application.Features.ProductMedias.Queries.GetAll;
 
 public sealed class GetAllProductMediasQuery : PagingRequest, IQuery<PagedResult<ProductMediaResponse>>
 {

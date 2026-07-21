@@ -1,6 +1,6 @@
 using FluentValidation;
 
-namespace Platform.Catalog.API.Application.Features.Categories.Commands.Create;
+namespace Catalog.API.Application.Features.Categories.Commands.Create;
 
 public sealed class CreateCategoryValidator : AbstractValidator<CreateCategoryCommand>
 {

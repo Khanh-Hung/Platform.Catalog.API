@@ -1,7 +1,7 @@
-using Platform.Application.Messaging;
-using Platform.Catalog.API.Application.Features.Categories.Responses;
+using Application.Messaging;
+using Catalog.API.Application.Features.Categories.Responses;
 
-namespace Platform.Catalog.API.Application.Features.Categories.Commands.Create;
+namespace Catalog.API.Application.Features.Categories.Commands.Create;
 
 public sealed class CreateCategoryCommand : ICommand<CategoryResponse>
 {

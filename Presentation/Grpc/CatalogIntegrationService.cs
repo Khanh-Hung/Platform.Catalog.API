@@ -1,12 +1,12 @@
 using Grpc.Core;
-using Platform.Application.Abstractions.Data;
-using Platform.Catalog.API.Application.Features.Products.Mappers;
-using Platform.Catalog.API.Domain.Enums;
-using Platform.Catalog.API.Infrastructure.Persistence.Models;
-using Platform.Catalog.Grpc;
-using Platform.Common.Grpc;
+using Application.Abstractions.Data;
+using Catalog.API.Application.Features.Products.Mappers;
+using Catalog.API.Domain.Enums;
+using Catalog.API.Infrastructure.Persistence.Models;
+using Catalog.Grpc;
+using Common.Grpc;
 
-namespace Platform.Catalog.API.Presentation.Grpc;
+namespace Catalog.API.Presentation.Grpc;
 
 public sealed class CatalogIntegrationService : CatalogIntegration.CatalogIntegrationBase
 {

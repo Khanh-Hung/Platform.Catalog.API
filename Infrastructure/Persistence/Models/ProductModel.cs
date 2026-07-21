@@ -1,9 +1,9 @@
-using Platform.Catalog.API.Domain.Enums;
-using Platform.Domain.Common;
+using Catalog.API.Domain.Enums;
+using Domain.Common;
 using System.ComponentModel.DataAnnotations.Schema;
 using System.Text.Json;
 
-namespace Platform.Catalog.API.Infrastructure.Persistence.Models;
+namespace Catalog.API.Infrastructure.Persistence.Models;
 
 [Table("Products")]
 public class ProductModel : Entity

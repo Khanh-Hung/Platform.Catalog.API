@@ -1,4 +1,4 @@
-namespace Platform.Catalog.API.Application.Features.Categories.Commands.Update;
+namespace Catalog.API.Application.Features.Categories.Commands.Update;
 
 public sealed class UpdateCategoryRequest
 {

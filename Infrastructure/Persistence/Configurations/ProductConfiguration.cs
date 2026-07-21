@@ -1,8 +1,8 @@
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
-using Platform.Catalog.API.Infrastructure.Persistence.Models;
+using Catalog.API.Infrastructure.Persistence.Models;
 
-namespace Platform.Catalog.API.Infrastructure.Persistence.Configurations
+namespace Catalog.API.Infrastructure.Persistence.Configurations
 {
     public sealed class ProductConfiguration : IEntityTypeConfiguration<ProductModel>
     {

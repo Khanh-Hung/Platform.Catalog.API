@@ -1,4 +1,4 @@
-namespace Platform.Catalog.API.Domain.Enums
+namespace Catalog.API.Domain.Enums
 {
     public enum BlobStatus
     {

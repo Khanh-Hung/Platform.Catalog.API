@@ -1,14 +1,14 @@
 using MediatR;
 using Microsoft.AspNetCore.Http;
-using Platform.Catalog.API.Application.Abstractions.Stores;
-using Platform.Catalog.API.Application.Features.Products.Commands.ApproveByOwner;
-using Platform.Catalog.API.Application.Features.Products.Services;
-using Platform.Catalog.API.Domain.Enums;
-using Platform.Catalog.API.Infrastructure.Persistence.Models;
-using Platform.Catalog.API.Tests.Testing;
+using Catalog.API.Application.Abstractions.Stores;
+using Catalog.API.Application.Features.Products.Commands.ApproveByOwner;
+using Catalog.API.Application.Features.Products.Services;
+using Catalog.API.Domain.Enums;
+using Catalog.API.Infrastructure.Persistence.Models;
+using Catalog.API.Tests.Testing;
 using Xunit;
 
-namespace Platform.Catalog.API.Tests.Application.Features.Products.Commands.ApproveByOwner;
+namespace Catalog.API.Tests.Application.Features.Products.Commands.ApproveByOwner;
 
 public sealed class ApproveProductByOwnerHandlerTests
 {

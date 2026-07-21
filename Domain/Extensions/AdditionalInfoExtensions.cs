@@ -1,7 +1,7 @@
-using Platform.BuildingBlocks.Json;
+using BuildingBlocks.Json;
 using System.Text.Json;
 
-namespace Platform.Catalog.API.Domain.Extensions
+namespace Catalog.API.Domain.Extensions
 {
     public static class AdditionalInfoExtensions
     {

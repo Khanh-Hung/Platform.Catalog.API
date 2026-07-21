@@ -1,6 +1,6 @@
-using Platform.Domain.Common;
+using Domain.Common;
 
-namespace Platform.Catalog.API.Domain.Entities
+namespace Catalog.API.Domain.Entities
 {
     public abstract class ProductAsset : Entity
     {

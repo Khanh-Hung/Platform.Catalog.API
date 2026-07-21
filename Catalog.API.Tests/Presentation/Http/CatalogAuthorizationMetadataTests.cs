@@ -1,8 +1,8 @@
 using Microsoft.AspNetCore.Authorization;
-using Platform.Catalog.API.Presentation.Http;
+using Catalog.API.Presentation.Http;
 using Xunit;
 
-namespace Platform.Catalog.API.Tests.Presentation.Http;
+namespace Catalog.API.Tests.Presentation.Http;
 
 public sealed class CatalogAuthorizationMetadataTests
 {

@@ -17,7 +17,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\Platform.Catalog.API.csproj" />
+    <ProjectReference Include="..\Catalog.API.csproj" />
   </ItemGroup>
 
 </Project>

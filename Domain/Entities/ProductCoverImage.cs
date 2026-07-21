@@ -1,4 +1,4 @@
-namespace Platform.Catalog.API.Domain.Entities
+namespace Catalog.API.Domain.Entities
 {
     public sealed class ProductCoverImage : ProductAsset
     {

@@ -1,4 +1,4 @@
-namespace Platform.Catalog.API.Application.Features.Products.Commands.Create;
+namespace Catalog.API.Application.Features.Products.Commands.Create;
 
 public sealed class CreateProductRequest
 {

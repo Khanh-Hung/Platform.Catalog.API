@@ -1,6 +1,6 @@
-using Platform.Contracts.Messages.Stocks;
+using Contracts.Messages.Stocks;
 
-namespace Platform.Catalog.API.Application.Abstractions.Messaging;
+namespace Catalog.API.Application.Abstractions.Messaging;
 
 public interface ICatalogOutboxWriter
 {

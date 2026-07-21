@@ -1,6 +1,6 @@
-using Platform.Catalog.API.Domain.Enums;
+using Catalog.API.Domain.Enums;
 
-namespace Platform.Catalog.API.Domain.ValueObjects
+namespace Catalog.API.Domain.ValueObjects
 {
     public class BlobMetadata
     {

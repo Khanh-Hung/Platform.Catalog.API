@@ -1,6 +1,6 @@
-using Platform.Application.Messaging;
+using Application.Messaging;
 
-namespace Platform.Catalog.API.Application.Features.Products.Commands.SetCover;
+namespace Catalog.API.Application.Features.Products.Commands.SetCover;
 
 public sealed class SetProductCoverCommand : ICommand<bool>
 {

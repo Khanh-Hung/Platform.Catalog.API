@@ -1,7 +1,7 @@
-using Platform.Application.Messaging;
-using Platform.Catalog.API.Application.Features.Products.Responses;
+using Application.Messaging;
+using Catalog.API.Application.Features.Products.Responses;
 
-namespace Platform.Catalog.API.Application.Features.Products.Commands.Create;
+namespace Catalog.API.Application.Features.Products.Commands.Create;
 
 public sealed class CreateProductCommand : ICommand<ProductResponse>
 {

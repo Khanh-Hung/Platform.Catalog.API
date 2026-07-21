@@ -1,10 +1,10 @@
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Options;
-using Platform.BuildingBlocks.DateTimes;
-using Platform.Catalog.API.Infrastructure.Configurations;
-using Platform.Catalog.API.Infrastructure.Data;
+using BuildingBlocks.DateTimes;
+using Catalog.API.Infrastructure.Configurations;
+using Catalog.API.Infrastructure.Data;
 
-namespace Platform.Catalog.API.Infrastructure.Outbox;
+namespace Catalog.API.Infrastructure.Outbox;
 
 public sealed class OutboxCleanupService : BackgroundService
 {

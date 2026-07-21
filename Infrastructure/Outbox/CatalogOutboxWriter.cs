@@ -1,10 +1,10 @@
 using System.Text.Json;
-using Platform.Application.Abstractions.Data;
-using Platform.Catalog.API.Application.Abstractions.Messaging;
-using Platform.Catalog.API.Infrastructure.Persistence.Models;
-using Platform.Contracts.Messages.Stocks;
+using Application.Abstractions.Data;
+using Catalog.API.Application.Abstractions.Messaging;
+using Catalog.API.Infrastructure.Persistence.Models;
+using Contracts.Messages.Stocks;
 
-namespace Platform.Catalog.API.Infrastructure.Outbox;
+namespace Catalog.API.Infrastructure.Outbox;
 
 public sealed class CatalogOutboxWriter : ICatalogOutboxWriter
 {

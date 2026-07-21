@@ -1,11 +1,11 @@
 using MediatR;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
-using Platform.BuildingBlocks.Requests;
-using Platform.BuildingBlocks.Responses;
-using Platform.Catalog.API.Application.Features.Categories.Queries.GetAll;
+using BuildingBlocks.Requests;
+using BuildingBlocks.Responses;
+using Catalog.API.Application.Features.Categories.Queries.GetAll;
 
-namespace Platform.Catalog.API.Presentation.Http;
+namespace Catalog.API.Presentation.Http;
 
 [Route("api/categories")]
 [ApiController]

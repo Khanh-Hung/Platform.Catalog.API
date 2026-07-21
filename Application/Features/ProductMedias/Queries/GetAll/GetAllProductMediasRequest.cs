@@ -1,4 +1,4 @@
-namespace Platform.Catalog.API.Application.Features.ProductMedias.Queries.GetAll;
+namespace Catalog.API.Application.Features.ProductMedias.Queries.GetAll;
 
 public sealed class GetAllProductMediasRequest
 {

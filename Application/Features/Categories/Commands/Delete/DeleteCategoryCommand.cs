@@ -1,7 +1,7 @@
 using MediatR;
-using Platform.Application.Messaging;
+using Application.Messaging;
 
-namespace Platform.Catalog.API.Application.Features.Categories.Commands.Delete;
+namespace Catalog.API.Application.Features.Categories.Commands.Delete;
 
 public sealed class DeleteCategoryCommand : ICommand
 {

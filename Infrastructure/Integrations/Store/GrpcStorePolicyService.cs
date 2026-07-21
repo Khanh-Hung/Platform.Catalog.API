@@ -1,11 +1,11 @@
 using Grpc.Core;
 using Microsoft.Extensions.Options;
-using Platform.Catalog.API.Application.Abstractions.Stores;
-using Platform.Catalog.API.Domain.Enums;
-using Platform.Common.Grpc;
-using Platform.Store.Grpc;
+using Catalog.API.Application.Abstractions.Stores;
+using Catalog.API.Domain.Enums;
+using Common.Grpc;
+using Store.Grpc;
 
-namespace Platform.Catalog.API.Infrastructure.Integrations.Store;
+namespace Catalog.API.Infrastructure.Integrations.Store;
 
 public sealed class GrpcStorePolicyService : IStorePolicyService
 {

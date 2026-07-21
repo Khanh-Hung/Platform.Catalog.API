@@ -1,8 +1,8 @@
-using Platform.Domain.Common;
-using Platform.Catalog.API.Domain.Enums;
+using Domain.Common;
+using Catalog.API.Domain.Enums;
 using System.ComponentModel.DataAnnotations.Schema;
 
-namespace Platform.Catalog.API.Infrastructure.Persistence.Models;
+namespace Catalog.API.Infrastructure.Persistence.Models;
 
 [Table("Categories")]
 public sealed class CategoryModel : Entity

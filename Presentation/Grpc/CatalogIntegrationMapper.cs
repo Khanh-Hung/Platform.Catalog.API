@@ -1,9 +1,9 @@
-using Platform.Catalog.API.Domain.Enums;
-using Platform.Catalog.API.Infrastructure.Persistence.Models;
-using Platform.Catalog.Grpc;
-using Platform.Common.Grpc;
+using Catalog.API.Domain.Enums;
+using Catalog.API.Infrastructure.Persistence.Models;
+using Catalog.Grpc;
+using Common.Grpc;
 
-namespace Platform.Catalog.API.Presentation.Grpc;
+namespace Catalog.API.Presentation.Grpc;
 
 public static class CatalogIntegrationMapper
 {

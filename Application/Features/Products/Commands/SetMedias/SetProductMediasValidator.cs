@@ -1,6 +1,6 @@
 using FluentValidation;
 
-namespace Platform.Catalog.API.Application.Features.Products.Commands.SetMedias;
+namespace Catalog.API.Application.Features.Products.Commands.SetMedias;
 
 public sealed class SetProductMediasValidator : AbstractValidator<SetProductMediasCommand>
 {

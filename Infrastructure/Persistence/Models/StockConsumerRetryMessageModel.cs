@@ -1,7 +1,7 @@
-using Platform.Domain.Common;
+using Domain.Common;
 using System.ComponentModel.DataAnnotations.Schema;
 
-namespace Platform.Catalog.API.Infrastructure.Persistence.Models;
+namespace Catalog.API.Infrastructure.Persistence.Models;
 
 [Table("StockConsumerRetryMessages")]
 public sealed class StockConsumerRetryMessageModel : Entity

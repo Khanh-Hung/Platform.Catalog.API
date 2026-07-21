@@ -1,8 +1,8 @@
-using Platform.Application.DependencyInjection;
-using Platform.Api.Extensions;
-using Platform.Catalog.API.Infrastructure.DependencyInjection;
-using Platform.Catalog.API.Infrastructure.Data;
-using Platform.Catalog.API.Presentation.Grpc;
+using Application.DependencyInjection;
+using Api.Extensions;
+using Catalog.API.Infrastructure.DependencyInjection;
+using Catalog.API.Infrastructure.Data;
+using Catalog.API.Presentation.Grpc;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -10,18 +10,18 @@ builder.Services.AddApplication(typeof(Program).Assembly);
 builder.Services.AddCatalogInfrastructure(builder.Configuration);
 builder.Services.AddControllers();
 builder.Services.AddGrpc();
-builder.Services.AddPlatformRuntime();
-builder.Services.AddPlatformAuthentication(builder.Configuration);
-builder.Services.AddPlatformSwaggerJwt("Platform Catalog API");
+builder.Services.AddRuntime();
+builder.Services.AddAuthentication(builder.Configuration);
+builder.Services.AddSwaggerJwt("Catalog API");
 
 var app = builder.Build();
 
 await app.ApplyMigrationsAsync<CatalogDbContext>();
 
-app.UsePlatformRuntime();
+app.UseRuntime();
 app.UseHttpsRedirection();
-app.UsePlatformSwagger();
-app.UsePlatformAuthentication();
+app.UseSwagger();
+app.UseAuthentication();
 
 app.MapControllers();
 app.MapGrpcService<CatalogIntegrationService>();

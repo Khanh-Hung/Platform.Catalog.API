@@ -1,7 +1,7 @@
-using Platform.Catalog.API.Application.Features.ProductMedias.Responses;
-using Platform.Catalog.API.Infrastructure.Persistence.Models;
+using Catalog.API.Application.Features.ProductMedias.Responses;
+using Catalog.API.Infrastructure.Persistence.Models;
 
-namespace Platform.Catalog.API.Application.Features.ProductMedias.Mappers;
+namespace Catalog.API.Application.Features.ProductMedias.Mappers;
 
 public static class ProductMediaResponseMapper
 {

@@ -1,4 +1,4 @@
-namespace Platform.Catalog.API.Infrastructure.Outbox;
+namespace Catalog.API.Infrastructure.Outbox;
 
 public static class CatalogOutboxMessageTypes
 {

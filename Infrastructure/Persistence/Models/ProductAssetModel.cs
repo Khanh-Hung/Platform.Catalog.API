@@ -1,6 +1,6 @@
-using Platform.Domain.Common;
+using Domain.Common;
 
-namespace Platform.Catalog.API.Infrastructure.Persistence.Models;
+namespace Catalog.API.Infrastructure.Persistence.Models;
 
 public abstract class ProductAssetModel : Entity
 {

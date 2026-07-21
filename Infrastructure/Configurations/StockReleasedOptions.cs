@@ -1,6 +1,6 @@
-using Platform.Messaging.Configurations;
+using Messaging.Configurations;
 
-namespace Platform.Catalog.API.Infrastructure.Configurations;
+namespace Catalog.API.Infrastructure.Configurations;
 
 public sealed class StockReleasedOptions : KafkaTopicRetryOptions
 {

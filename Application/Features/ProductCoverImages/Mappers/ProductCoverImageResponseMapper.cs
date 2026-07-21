@@ -1,8 +1,8 @@
-using Platform.Catalog.API.Application.Features.ProductCoverImages.Responses;
-using Platform.Catalog.API.Domain.Entities;
-using Platform.Catalog.API.Infrastructure.Persistence.Models;
+using Catalog.API.Application.Features.ProductCoverImages.Responses;
+using Catalog.API.Domain.Entities;
+using Catalog.API.Infrastructure.Persistence.Models;
 
-namespace Platform.Catalog.API.Application.Features.ProductCoverImages.Mappers;
+namespace Catalog.API.Application.Features.ProductCoverImages.Mappers;
 
 public static class ProductCoverImageResponseMapper
 {

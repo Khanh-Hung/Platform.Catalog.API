@@ -1,4 +1,4 @@
-namespace Platform.Catalog.API.Infrastructure.Integrations.Store;
+namespace Catalog.API.Infrastructure.Integrations.Store;
 
 public sealed class StoreClientOptions
 {

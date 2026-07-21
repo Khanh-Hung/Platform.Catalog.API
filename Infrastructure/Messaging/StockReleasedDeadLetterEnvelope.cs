@@ -1,7 +1,7 @@
-using Platform.Contracts.Messages.Stocks;
-using Platform.Messaging.Models;
+using Contracts.Messages.Stocks;
+using Messaging.Models;
 
-namespace Platform.Catalog.API.Infrastructure.Messaging;
+namespace Catalog.API.Infrastructure.Messaging;
 
 public sealed class StockReleasedDeadLetterEnvelope : KafkaDeadLetterEnvelope<StockReleased>
 {

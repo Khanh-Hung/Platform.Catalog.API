@@ -1,6 +1,6 @@
-using Platform.Application.Messaging;
+using Application.Messaging;
 
-namespace Platform.Catalog.API.Application.Features.Products.Commands.SetMedias;
+namespace Catalog.API.Application.Features.Products.Commands.SetMedias;
 
 public sealed class SetProductMediasCommand : ICommand<bool>
 {

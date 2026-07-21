@@ -1,10 +1,10 @@
-using Platform.BuildingBlocks.Json;
-using Platform.Catalog.API.Application.Features.Categories.Mappers;
-using Platform.Catalog.API.Domain.Entities;
-using Platform.Catalog.API.Domain.ValueObjects;
-using Platform.Catalog.API.Infrastructure.Persistence.Models;
+using BuildingBlocks.Json;
+using Catalog.API.Application.Features.Categories.Mappers;
+using Catalog.API.Domain.Entities;
+using Catalog.API.Domain.ValueObjects;
+using Catalog.API.Infrastructure.Persistence.Models;
 
-namespace Platform.Catalog.API.Application.Features.Products.Mappers;
+namespace Catalog.API.Application.Features.Products.Mappers;
 
 public static class ProductPersistenceMapper
 {

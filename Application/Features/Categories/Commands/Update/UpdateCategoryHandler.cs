@@ -1,13 +1,13 @@
 using Microsoft.AspNetCore.Http;
-using Platform.Application.Abstractions.Data;
-using Platform.Application.Messaging;
-using Platform.BuildingBlocks.Responses;
-using Platform.Catalog.API.Application.Features.Categories.Mappers;
-using Platform.Catalog.API.Application.Features.Categories.Responses;
-using Platform.Catalog.API.Domain.Enums;
-using Platform.Catalog.API.Infrastructure.Persistence.Models;
+using Application.Abstractions.Data;
+using Application.Messaging;
+using BuildingBlocks.Responses;
+using Catalog.API.Application.Features.Categories.Mappers;
+using Catalog.API.Application.Features.Categories.Responses;
+using Catalog.API.Domain.Enums;
+using Catalog.API.Infrastructure.Persistence.Models;
 
-namespace Platform.Catalog.API.Application.Features.Categories.Commands.Update;
+namespace Catalog.API.Application.Features.Categories.Commands.Update;
 
 public sealed class UpdateCategoryHandler : ICommandHandler<UpdateCategoryCommand, CategoryResponse>
 {

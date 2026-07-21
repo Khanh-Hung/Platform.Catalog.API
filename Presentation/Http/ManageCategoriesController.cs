@@ -1,12 +1,12 @@
 using MediatR;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
-using Platform.BuildingBlocks.Responses;
-using Platform.Catalog.API.Application.Features.Categories.Commands.Create;
-using Platform.Catalog.API.Application.Features.Categories.Commands.Delete;
-using Platform.Catalog.API.Application.Features.Categories.Commands.Update;
+using BuildingBlocks.Responses;
+using Catalog.API.Application.Features.Categories.Commands.Create;
+using Catalog.API.Application.Features.Categories.Commands.Delete;
+using Catalog.API.Application.Features.Categories.Commands.Update;
 
-namespace Platform.Catalog.API.Presentation.Http;
+namespace Catalog.API.Presentation.Http;
 
 [Route("api/manage/categories")]
 [ApiController]

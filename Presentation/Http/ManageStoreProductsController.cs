@@ -1,11 +1,11 @@
 using MediatR;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
-using Platform.BuildingBlocks.Requests;
-using Platform.BuildingBlocks.Responses;
-using Platform.Catalog.API.Application.Features.Products.Queries.GetPendingOwnerApprovalProducts;
+using BuildingBlocks.Requests;
+using BuildingBlocks.Responses;
+using Catalog.API.Application.Features.Products.Queries.GetPendingOwnerApprovalProducts;
 
-namespace Platform.Catalog.API.Presentation.Http;
+namespace Catalog.API.Presentation.Http;
 
 [Route("api/manage/stores/me/products")]
 [ApiController]

@@ -1,12 +1,12 @@
 using Microsoft.AspNetCore.Http;
-using Platform.Catalog.API.Application.Abstractions.Stores;
-using Platform.Catalog.API.Application.Features.Products.Commands.Delete;
-using Platform.Catalog.API.Domain.Enums;
-using Platform.Catalog.API.Infrastructure.Persistence.Models;
-using Platform.Catalog.API.Tests.Testing;
+using Catalog.API.Application.Abstractions.Stores;
+using Catalog.API.Application.Features.Products.Commands.Delete;
+using Catalog.API.Domain.Enums;
+using Catalog.API.Infrastructure.Persistence.Models;
+using Catalog.API.Tests.Testing;
 using Xunit;
 
-namespace Platform.Catalog.API.Tests.Application.Features.Products.Commands.Delete;
+namespace Catalog.API.Tests.Application.Features.Products.Commands.Delete;
 
 public sealed class DeleteProductHandlerTests
 {

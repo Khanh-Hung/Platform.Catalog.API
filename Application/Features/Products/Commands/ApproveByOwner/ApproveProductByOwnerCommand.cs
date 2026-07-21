@@ -1,6 +1,6 @@
-using Platform.Application.Messaging;
+using Application.Messaging;
 
-namespace Platform.Catalog.API.Application.Features.Products.Commands.ApproveByOwner;
+namespace Catalog.API.Application.Features.Products.Commands.ApproveByOwner;
 
 public sealed class ApproveProductByOwnerCommand : ICommand
 {

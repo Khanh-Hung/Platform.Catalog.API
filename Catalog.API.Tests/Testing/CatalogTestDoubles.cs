@@ -1,20 +1,20 @@
 using System.Linq.Expressions;
 using System.Text.Json;
 using Microsoft.EntityFrameworkCore.Storage;
-using Platform.Application.Abstractions.Data;
-using Platform.Application.Abstractions.Storage;
-using Platform.BuildingBlocks.Abstractions;
-using Platform.BuildingBlocks.Responses;
-using Platform.BuildingBlocks.Json;
-using Platform.Catalog.API.Application.Abstractions.Stores;
-using Platform.Catalog.API.Domain.Entities;
-using Platform.Catalog.API.Domain.Enums;
-using Platform.Catalog.API.Domain.ValueObjects;
-using Platform.Catalog.API.Infrastructure.Persistence.Models;
-using Platform.Domain.Common;
-using Platform.SystemContext.Abstractions;
+using Application.Abstractions.Data;
+using Application.Abstractions.Storage;
+using BuildingBlocks.Abstractions;
+using BuildingBlocks.Responses;
+using BuildingBlocks.Json;
+using Catalog.API.Application.Abstractions.Stores;
+using Catalog.API.Domain.Entities;
+using Catalog.API.Domain.Enums;
+using Catalog.API.Domain.ValueObjects;
+using Catalog.API.Infrastructure.Persistence.Models;
+using Domain.Common;
+using SystemContext.Abstractions;
 
-namespace Platform.Catalog.API.Tests.Testing;
+namespace Catalog.API.Tests.Testing;
 
 internal sealed class FakeUnitOfWork : IUnitOfWork
 {

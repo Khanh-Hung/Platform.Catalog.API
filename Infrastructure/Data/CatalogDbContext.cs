@@ -1,10 +1,10 @@
 using Microsoft.EntityFrameworkCore;
-using Platform.BuildingBlocks.Abstractions;
-using Platform.Catalog.API.Infrastructure.Persistence.Models;
-using Platform.Infrastructure.Data;
+using BuildingBlocks.Abstractions;
+using Catalog.API.Infrastructure.Persistence.Models;
+using Infrastructure.Data;
 using System.Reflection;
 
-namespace Platform.Catalog.API.Infrastructure.Data
+namespace Catalog.API.Infrastructure.Data
 {
     public class CatalogDbContext : BaseDbContext
     {

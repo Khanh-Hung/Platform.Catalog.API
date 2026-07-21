@@ -1,16 +1,16 @@
 using MediatR;
 using Microsoft.AspNetCore.Http;
-using Platform.Application.Abstractions.Data;
-using Platform.Application.Messaging;
-using Platform.BuildingBlocks.Responses;
-using Platform.Catalog.API.Application.Abstractions.Stores;
-using Platform.Catalog.API.Application.Features.Products.Mappers;
-using Platform.Catalog.API.Application.Features.Products.Services;
-using Platform.Catalog.API.Domain.Enums;
-using Platform.Catalog.API.Infrastructure.Persistence.Models;
-using Platform.SystemContext.Abstractions;
+using Application.Abstractions.Data;
+using Application.Messaging;
+using BuildingBlocks.Responses;
+using Catalog.API.Application.Abstractions.Stores;
+using Catalog.API.Application.Features.Products.Mappers;
+using Catalog.API.Application.Features.Products.Services;
+using Catalog.API.Domain.Enums;
+using Catalog.API.Infrastructure.Persistence.Models;
+using SystemContext.Abstractions;
 
-namespace Platform.Catalog.API.Application.Features.Products.Commands.ApproveByOwner;
+namespace Catalog.API.Application.Features.Products.Commands.ApproveByOwner;
 
 public sealed class ApproveProductByOwnerHandler : ICommandHandler<ApproveProductByOwnerCommand>
 {

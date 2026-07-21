@@ -1,13 +1,13 @@
 using Microsoft.AspNetCore.Http;
-using Platform.Application.Abstractions.Data;
-using Platform.Application.Messaging;
-using Platform.BuildingBlocks.Responses;
-using Platform.Catalog.API.Application.Features.Products.Responses;
-using Platform.Catalog.API.Domain.Enums;
-using Platform.Catalog.API.Infrastructure.Persistence.Models;
-using Platform.SystemContext.Abstractions;
+using Application.Abstractions.Data;
+using Application.Messaging;
+using BuildingBlocks.Responses;
+using Catalog.API.Application.Features.Products.Responses;
+using Catalog.API.Domain.Enums;
+using Catalog.API.Infrastructure.Persistence.Models;
+using SystemContext.Abstractions;
 
-namespace Platform.Catalog.API.Application.Features.Products.Queries.AuthorizeUpload;
+namespace Catalog.API.Application.Features.Products.Queries.AuthorizeUpload;
 
 public sealed class AuthorizeProductUploadHandler : IQueryHandler<AuthorizeProductUploadQuery, ProductUploadAuthorizationResponse>
 {

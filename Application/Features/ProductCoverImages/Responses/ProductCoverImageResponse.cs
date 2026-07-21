@@ -1,4 +1,4 @@
-namespace Platform.Catalog.API.Application.Features.ProductCoverImages.Responses;
+namespace Catalog.API.Application.Features.ProductCoverImages.Responses;
 
 public sealed class ProductCoverImageResponse
 {

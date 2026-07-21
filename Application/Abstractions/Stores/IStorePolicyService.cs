@@ -1,6 +1,6 @@
-using Platform.Catalog.API.Domain.Enums;
+using Catalog.API.Domain.Enums;
 
-namespace Platform.Catalog.API.Application.Abstractions.Stores;
+namespace Catalog.API.Application.Abstractions.Stores;
 
 public interface IStorePolicyService
 {

@@ -1,7 +1,7 @@
-using Platform.Catalog.API.Domain.Entities;
-using Platform.Catalog.API.Infrastructure.Persistence.Models;
+using Catalog.API.Domain.Entities;
+using Catalog.API.Infrastructure.Persistence.Models;
 
-namespace Platform.Catalog.API.Application.Features.Categories.Mappers;
+namespace Catalog.API.Application.Features.Categories.Mappers;
 
 public static class CategoryPersistenceMapper
 {

@@ -1,18 +1,18 @@
 using System.Text.Json;
 using Microsoft.Extensions.Options;
-using Platform.BuildingBlocks.DateTimes;
-using Platform.Catalog.API.Application.Features.Products.Services;
-using Platform.Catalog.API.Infrastructure.Configurations;
-using Platform.Catalog.API.Infrastructure.Data;
-using Platform.Catalog.API.Infrastructure.Messaging;
-using Platform.Catalog.API.Infrastructure.Persistence.Models;
-using Platform.Contracts.Messages.Stocks;
-using Platform.Messaging.Abstractions;
-using Platform.Messaging.Helpers;
-using Platform.Messaging.Hosting;
-using Platform.Messaging.Models;
+using BuildingBlocks.DateTimes;
+using Catalog.API.Application.Features.Products.Services;
+using Catalog.API.Infrastructure.Configurations;
+using Catalog.API.Infrastructure.Data;
+using Catalog.API.Infrastructure.Messaging;
+using Catalog.API.Infrastructure.Persistence.Models;
+using Contracts.Messages.Stocks;
+using Messaging.Abstractions;
+using Messaging.Helpers;
+using Messaging.Hosting;
+using Messaging.Models;
 
-namespace Platform.Catalog.API.Consumers;
+namespace Catalog.API.Consumers;
 
 public sealed class StockReleaseRequestedConsumerService
     : KafkaJsonConsumerWithPersistentRetryBase<StockReleaseRequested, StockReleaseConsumerOptions>

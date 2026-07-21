@@ -1,15 +1,15 @@
-using Platform.Application.Abstractions.Data;
-using Platform.Application.Abstractions.Storage;
-using Platform.Application.Messaging;
-using Platform.BuildingBlocks.Responses;
-using Platform.Catalog.API.Application.Features.ProductCoverImages.Responses;
-using Platform.Catalog.API.Application.Features.ProductCoverImages.Shared;
-using Platform.Catalog.API.Application.Features.Products.Mappers;
-using Platform.Catalog.API.Application.Features.Products.Responses;
-using Platform.Catalog.API.Domain.Enums;
-using Platform.Catalog.API.Infrastructure.Persistence.Models;
+using Application.Abstractions.Data;
+using Application.Abstractions.Storage;
+using Application.Messaging;
+using BuildingBlocks.Responses;
+using Catalog.API.Application.Features.ProductCoverImages.Responses;
+using Catalog.API.Application.Features.ProductCoverImages.Shared;
+using Catalog.API.Application.Features.Products.Mappers;
+using Catalog.API.Application.Features.Products.Responses;
+using Catalog.API.Domain.Enums;
+using Catalog.API.Infrastructure.Persistence.Models;
 
-namespace Platform.Catalog.API.Application.Features.Products.Queries.GetById;
+namespace Catalog.API.Application.Features.Products.Queries.GetById;
 
 public sealed class GetProductByIdHandler : IQueryHandler<GetProductByIdQuery, ProductResponse>
 {

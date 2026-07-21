@@ -1,22 +1,22 @@
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Options;
-using Platform.Catalog.API.Application.Abstractions.Messaging;
-using Platform.Catalog.API.Application.Abstractions.Stores;
-using Platform.Catalog.API.Application.Features.Products.Services;
-using Platform.Catalog.API.Consumers;
-using Platform.Catalog.API.Infrastructure.Configurations;
-using Platform.Catalog.API.Infrastructure.Constants;
-using Platform.Catalog.API.Infrastructure.Integrations.Store;
-using Platform.Catalog.API.Infrastructure.Messaging;
-using Platform.Catalog.API.Infrastructure.Data;
-using Platform.Catalog.API.Infrastructure.Outbox;
-using Platform.Infrastructure.DependencyInjection;
-using Platform.Infrastructure.Data;
-using Platform.Messaging.DependencyInjection;
-using Platform.Store.Grpc;
-using Platform.SystemContext.DependencyInjection;
+using Catalog.API.Application.Abstractions.Messaging;
+using Catalog.API.Application.Abstractions.Stores;
+using Catalog.API.Application.Features.Products.Services;
+using Catalog.API.Consumers;
+using Catalog.API.Infrastructure.Configurations;
+using Catalog.API.Infrastructure.Constants;
+using Catalog.API.Infrastructure.Integrations.Store;
+using Catalog.API.Infrastructure.Messaging;
+using Catalog.API.Infrastructure.Data;
+using Catalog.API.Infrastructure.Outbox;
+using Infrastructure.DependencyInjection;
+using Infrastructure.Data;
+using Messaging.DependencyInjection;
+using Store.Grpc;
+using SystemContext.DependencyInjection;
 
-namespace Platform.Catalog.API.Infrastructure.DependencyInjection;
+namespace Catalog.API.Infrastructure.DependencyInjection;
 
 public static class DependencyInjection
 {

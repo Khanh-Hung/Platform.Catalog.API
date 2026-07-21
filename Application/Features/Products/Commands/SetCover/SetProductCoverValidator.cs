@@ -1,6 +1,6 @@
 using FluentValidation;
 
-namespace Platform.Catalog.API.Application.Features.Products.Commands.SetCover;
+namespace Catalog.API.Application.Features.Products.Commands.SetCover;
 
 public sealed class SetProductCoverValidator : AbstractValidator<SetProductCoverCommand>
 {

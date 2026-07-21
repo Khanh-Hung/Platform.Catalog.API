@@ -1,12 +1,12 @@
-using Platform.BuildingBlocks.DateTimes;
-using Platform.Catalog.API.Domain.Enums;
-using Platform.Catalog.API.Domain.Errors;
-using Platform.Catalog.API.Domain.Extensions;
-using Platform.Catalog.API.Domain.ValueObjects;
-using Platform.Domain.Common;
+using BuildingBlocks.DateTimes;
+using Catalog.API.Domain.Enums;
+using Catalog.API.Domain.Errors;
+using Catalog.API.Domain.Extensions;
+using Catalog.API.Domain.ValueObjects;
+using Domain.Common;
 using System.Text.Json;
 
-namespace Platform.Catalog.API.Domain.Entities
+namespace Catalog.API.Domain.Entities
 {
     public class Product : AggregateRoot
     {

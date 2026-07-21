@@ -1,8 +1,8 @@
-using Platform.BuildingBlocks.DateTimes;
-using Platform.Catalog.API.Application.Abstractions.Messaging;
-using Platform.Contracts.Messages.Stocks;
+using BuildingBlocks.DateTimes;
+using Catalog.API.Application.Abstractions.Messaging;
+using Contracts.Messages.Stocks;
 
-namespace Platform.Catalog.API.Infrastructure.Messaging;
+namespace Catalog.API.Infrastructure.Messaging;
 
 public sealed class StockSagaResultPublisher
 {

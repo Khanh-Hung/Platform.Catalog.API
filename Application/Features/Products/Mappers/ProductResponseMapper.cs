@@ -1,10 +1,10 @@
-using Platform.BuildingBlocks.DateTimes;
-using Platform.Catalog.API.Application.Features.ProductCoverImages.Mappers;
-using Platform.Catalog.API.Domain.Entities;
-using Platform.Catalog.API.Application.Features.Products.Responses;
-using Platform.Catalog.API.Infrastructure.Persistence.Models;
+using BuildingBlocks.DateTimes;
+using Catalog.API.Application.Features.ProductCoverImages.Mappers;
+using Catalog.API.Domain.Entities;
+using Catalog.API.Application.Features.Products.Responses;
+using Catalog.API.Infrastructure.Persistence.Models;
 
-namespace Platform.Catalog.API.Application.Features.Products.Mappers;
+namespace Catalog.API.Application.Features.Products.Mappers;
 
 public static class ProductResponseMapper
 {

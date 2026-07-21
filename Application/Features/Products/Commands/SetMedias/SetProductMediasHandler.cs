@@ -1,13 +1,13 @@
-using Platform.Application.Abstractions.Data;
-using Platform.Application.Messaging;
-using Platform.BuildingBlocks.Responses;
-using Platform.Catalog.API.Application.Features.Products.Mappers;
-using Platform.Catalog.API.Domain.Entities;
-using Platform.Catalog.API.Domain.Enums;
-using Platform.Catalog.API.Infrastructure.Persistence.Models;
-using Platform.SystemContext.Abstractions;
+using Application.Abstractions.Data;
+using Application.Messaging;
+using BuildingBlocks.Responses;
+using Catalog.API.Application.Features.Products.Mappers;
+using Catalog.API.Domain.Entities;
+using Catalog.API.Domain.Enums;
+using Catalog.API.Infrastructure.Persistence.Models;
+using SystemContext.Abstractions;
 
-namespace Platform.Catalog.API.Application.Features.Products.Commands.SetMedias;
+namespace Catalog.API.Application.Features.Products.Commands.SetMedias;
 
 public sealed class SetProductMediasHandler : ICommandHandler<SetProductMediasCommand, bool>
 {

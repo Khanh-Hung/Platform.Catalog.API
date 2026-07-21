@@ -1,18 +1,18 @@
 using MediatR;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
-using Platform.BuildingBlocks.Requests;
-using Platform.BuildingBlocks.Responses;
-using Platform.Catalog.API.Application.Features.Products.Commands.ApproveByOwner;
-using Platform.Catalog.API.Application.Features.Products.Commands.Create;
-using Platform.Catalog.API.Application.Features.Products.Commands.Delete;
-using Platform.Catalog.API.Application.Features.Products.Commands.SetCover;
-using Platform.Catalog.API.Application.Features.Products.Commands.SetMedias;
-using Platform.Catalog.API.Application.Features.Products.Commands.Update;
-using Platform.Catalog.API.Application.Features.Products.Queries.AuthorizeUpload;
-using Platform.Catalog.API.Application.Features.Products.Queries.GetCurrentUserPendingProducts;
+using BuildingBlocks.Requests;
+using BuildingBlocks.Responses;
+using Catalog.API.Application.Features.Products.Commands.ApproveByOwner;
+using Catalog.API.Application.Features.Products.Commands.Create;
+using Catalog.API.Application.Features.Products.Commands.Delete;
+using Catalog.API.Application.Features.Products.Commands.SetCover;
+using Catalog.API.Application.Features.Products.Commands.SetMedias;
+using Catalog.API.Application.Features.Products.Commands.Update;
+using Catalog.API.Application.Features.Products.Queries.AuthorizeUpload;
+using Catalog.API.Application.Features.Products.Queries.GetCurrentUserPendingProducts;
 
-namespace Platform.Catalog.API.Presentation.Http;
+namespace Catalog.API.Presentation.Http;
 
 [Route("api/manage/products")]
 [ApiController]

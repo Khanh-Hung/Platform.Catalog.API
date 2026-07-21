@@ -1,7 +1,7 @@
-using Platform.Application.Messaging;
-using Platform.Catalog.API.Application.Features.Products.Responses;
+using Application.Messaging;
+using Catalog.API.Application.Features.Products.Responses;
 
-namespace Platform.Catalog.API.Application.Features.Products.Commands.Delete;
+namespace Catalog.API.Application.Features.Products.Commands.Delete;
 
 public sealed class DeleteProductCommand : ICommand<ProductResponse>
 {

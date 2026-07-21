@@ -1,6 +1,6 @@
 using FluentValidation;
 
-namespace Platform.Catalog.API.Application.Features.Products.Commands.Delete;
+namespace Catalog.API.Application.Features.Products.Commands.Delete;
 
 public sealed class DeleteProductValidator : AbstractValidator<DeleteProductCommand>
 {

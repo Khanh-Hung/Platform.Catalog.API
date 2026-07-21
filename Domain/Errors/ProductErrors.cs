@@ -1,6 +1,6 @@
-using Platform.Domain.Common;
+using Domain.Common;
 
-namespace Platform.Catalog.API.Domain.Errors
+namespace Catalog.API.Domain.Errors
 {
     public static class ProductErrors
     {

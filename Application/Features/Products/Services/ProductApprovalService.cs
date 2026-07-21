@@ -1,12 +1,12 @@
 using MediatR;
-using Platform.Application.Abstractions.Data;
-using Platform.Application.Abstractions.Storage;
-using Platform.BuildingBlocks.Responses;
-using Platform.Catalog.API.Application.Features.Products.Mappers;
-using Platform.Catalog.API.Domain.Entities;
-using Platform.Catalog.API.Infrastructure.Persistence.Models;
+using Application.Abstractions.Data;
+using Application.Abstractions.Storage;
+using BuildingBlocks.Responses;
+using Catalog.API.Application.Features.Products.Mappers;
+using Catalog.API.Domain.Entities;
+using Catalog.API.Infrastructure.Persistence.Models;
 
-namespace Platform.Catalog.API.Application.Features.Products.Services;
+namespace Catalog.API.Application.Features.Products.Services;
 
 public sealed class ProductApprovalService
 {

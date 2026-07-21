@@ -1,6 +1,6 @@
-using Platform.Catalog.API.Domain.Enums;
+using Catalog.API.Domain.Enums;
 
-namespace Platform.Catalog.API.Domain.Entities
+namespace Catalog.API.Domain.Entities
 {
     public sealed class ProductMedia : ProductAsset
     {

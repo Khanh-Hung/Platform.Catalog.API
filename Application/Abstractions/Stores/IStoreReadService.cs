@@ -1,4 +1,4 @@
-namespace Platform.Catalog.API.Application.Abstractions.Stores;
+namespace Catalog.API.Application.Abstractions.Stores;
 
 public interface IStoreReadService
 {

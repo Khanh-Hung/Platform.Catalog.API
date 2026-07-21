@@ -1,4 +1,4 @@
-namespace Platform.Catalog.API.Infrastructure.Constants;
+namespace Catalog.API.Infrastructure.Constants;
 
 public static class ConfigurationSections
 {

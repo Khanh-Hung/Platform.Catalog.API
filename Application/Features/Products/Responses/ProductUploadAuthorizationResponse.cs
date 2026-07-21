@@ -1,4 +1,4 @@
-namespace Platform.Catalog.API.Application.Features.Products.Responses;
+namespace Catalog.API.Application.Features.Products.Responses;
 
 public sealed class ProductUploadAuthorizationResponse
 {

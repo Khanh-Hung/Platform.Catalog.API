@@ -1,12 +1,12 @@
 using System.Text.Json;
-using Platform.BuildingBlocks.DateTimes;
-using Platform.Catalog.API.Infrastructure.Data;
-using Platform.Messaging.Abstractions;
-using Platform.Messaging.Configurations;
-using Platform.Messaging.Helpers;
-using Platform.Messaging.Models;
+using BuildingBlocks.DateTimes;
+using Catalog.API.Infrastructure.Data;
+using Messaging.Abstractions;
+using Messaging.Configurations;
+using Messaging.Helpers;
+using Messaging.Models;
 
-namespace Platform.Catalog.API.Consumers;
+namespace Catalog.API.Consumers;
 
 internal static class StockRetryProcessor
 {

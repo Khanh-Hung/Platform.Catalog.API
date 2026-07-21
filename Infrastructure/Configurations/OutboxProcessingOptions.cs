@@ -1,4 +1,4 @@
-namespace Platform.Catalog.API.Infrastructure.Configurations;
+namespace Catalog.API.Infrastructure.Configurations;
 
 public sealed class OutboxProcessingOptions
 {

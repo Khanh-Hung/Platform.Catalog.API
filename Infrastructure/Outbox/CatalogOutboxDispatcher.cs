@@ -1,18 +1,18 @@
 using System.Text.Json;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Options;
-using Platform.BuildingBlocks.DateTimes;
-using Platform.Catalog.API.Infrastructure.Configurations;
-using Platform.Catalog.API.Infrastructure.Data;
-using Platform.Catalog.API.Infrastructure.Messaging;
-using Platform.Catalog.API.Infrastructure.Persistence.Models;
-using Platform.Contracts.Messages.Stocks;
-using Platform.Messaging.Abstractions;
-using Platform.Messaging.Configurations;
-using Platform.Messaging.Helpers;
-using Platform.Messaging.Hosting;
+using BuildingBlocks.DateTimes;
+using Catalog.API.Infrastructure.Configurations;
+using Catalog.API.Infrastructure.Data;
+using Catalog.API.Infrastructure.Messaging;
+using Catalog.API.Infrastructure.Persistence.Models;
+using Contracts.Messages.Stocks;
+using Messaging.Abstractions;
+using Messaging.Configurations;
+using Messaging.Helpers;
+using Messaging.Hosting;
 
-namespace Platform.Catalog.API.Infrastructure.Outbox;
+namespace Catalog.API.Infrastructure.Outbox;
 
 public sealed class CatalogOutboxDispatcher : KafkaOutboxDispatcherBase<ClaimedOutboxMessage>
 {
@@ -332,5 +332,5 @@ public sealed class ClaimedOutboxMessage
 
 internal sealed record OutboxPublishContext(
     IKafkaMessagePublisher Publisher,
-    Platform.Messaging.Configurations.KafkaTopicRetryOptions Options,
+    KafkaTopicRetryOptions Options,
     ClaimedOutboxMessage OutboxMessage);

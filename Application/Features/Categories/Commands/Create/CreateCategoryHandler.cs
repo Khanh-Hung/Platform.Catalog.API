@@ -1,13 +1,13 @@
-using Platform.Application.Abstractions.Data;
-using Platform.Application.Messaging;
+using Application.Abstractions.Data;
+using Application.Messaging;
 using Microsoft.AspNetCore.Http;
-using Platform.BuildingBlocks.Responses;
-using Platform.Catalog.API.Application.Features.Categories.Mappers;
-using Platform.Catalog.API.Application.Features.Categories.Responses;
-using Platform.Catalog.API.Domain.Entities;
-using Platform.Catalog.API.Infrastructure.Persistence.Models;
+using BuildingBlocks.Responses;
+using Catalog.API.Application.Features.Categories.Mappers;
+using Catalog.API.Application.Features.Categories.Responses;
+using Catalog.API.Domain.Entities;
+using Catalog.API.Infrastructure.Persistence.Models;
 
-namespace Platform.Catalog.API.Application.Features.Categories.Commands.Create;
+namespace Catalog.API.Application.Features.Categories.Commands.Create;
 
 public sealed class CreateCategoryHandler : ICommandHandler<CreateCategoryCommand, CategoryResponse>
 {

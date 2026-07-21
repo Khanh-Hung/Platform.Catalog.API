@@ -1,12 +1,12 @@
 using Microsoft.AspNetCore.Http;
-using Platform.Catalog.API.Application.Features.Products.Mappers;
-using Platform.Catalog.API.Application.Features.Products.Services;
-using Platform.Catalog.API.Domain.Enums;
-using Platform.Catalog.API.Infrastructure.Persistence.Models;
-using Platform.Catalog.API.Tests.Testing;
+using Catalog.API.Application.Features.Products.Mappers;
+using Catalog.API.Application.Features.Products.Services;
+using Catalog.API.Domain.Enums;
+using Catalog.API.Infrastructure.Persistence.Models;
+using Catalog.API.Tests.Testing;
 using Xunit;
 
-namespace Platform.Catalog.API.Tests.Application.Features.Products.Services;
+namespace Catalog.API.Tests.Application.Features.Products.Services;
 
 public sealed class ProductApprovalServiceTests
 {

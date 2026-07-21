@@ -1,7 +1,7 @@
-using Platform.Domain.Common;
-using Platform.Catalog.API.Domain.Enums;
+using Domain.Common;
+using Catalog.API.Domain.Enums;
 
-namespace Platform.Catalog.API.Domain.Entities
+namespace Catalog.API.Domain.Entities
 {
     public class Category : AggregateRoot
     {
