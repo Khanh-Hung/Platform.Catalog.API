@@ -25,4 +25,4 @@ jobs:
       test_path: 'Catalog.API.Tests/Catalog.API.Tests.csproj'
       dependencies: 'Platform-System/Api,Platform-System/BuildingBlocks,Platform-System/Domain,Platform-System/Infrastructure,Platform-System/SystemContext,Platform-System/Application,Platform-System/Contracts,Platform-System/Messaging'
       push_image: true
-      image_name: platform-catalog-api
+      image_name: catalog-api
