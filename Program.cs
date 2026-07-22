@@ -21,7 +21,7 @@ await app.ApplyMigrationsAsync<CatalogDbContext>();
 app.UseRuntime();
 app.UseHttpsRedirection();
 app.UseSwagger();
-app.UseAuthentication();
+app.UseAuthenticationAndAuthorization();
 
 app.MapControllers();
 app.MapGrpcService<CatalogIntegrationService>();
