@@ -44,7 +44,7 @@ public sealed class GrpcStorePolicyService : IStorePolicyService
                 StoreId = storeId
             };
         }
-        catch (RpcException)
+        catch (Exception)
         {
             return new CreateProductStorePolicyDecision { Action = CreateProductStorePolicyAction.StoreUnavailable };
         }
@@ -74,7 +74,7 @@ public sealed class GrpcStorePolicyService : IStorePolicyService
                 Action = response.Data.Action.ToDomain()
             };
         }
-        catch (RpcException)
+        catch (Exception)
         {
             return new ManageStoreProductPolicyDecision { Action = ManageStoreProductPolicyAction.StoreUnavailable };
         }
@@ -105,7 +105,7 @@ public sealed class GrpcStorePolicyService : IStorePolicyService
                 Action = response.Data.Action.ToDomain()
             };
         }
-        catch (RpcException)
+        catch (Exception)
         {
             return new OwnerStoreApprovalPolicyDecision { Action = OwnerStoreApprovalPolicyAction.ForbiddenStoreMembership };
         }
