@@ -6,7 +6,6 @@ using Catalog.API.Presentation.Grpc;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// Keep startup ordering explicit because migrations must run before background workers use outbox tables.
 builder.Services.AddApplication(typeof(Program).Assembly);
 builder.Services.AddCatalogInfrastructure(builder.Configuration);
 builder.Services.AddControllers();
