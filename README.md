@@ -16,8 +16,7 @@
 - [x] `DELETE /api/catalog/manage/products/{id}` - `MerchantUI/src/features/store/queries/store-product-manage-queries.ts`
 - [x] `POST /api/catalog/manage/products/{id}/approvals/owner` - `MerchantUI/src/features/store/queries/store-product-manage-queries.ts`
 - [x] `GET /api/catalog/manage/stores/me/products/pending-owner-review` - `MerchantUI/src/features/store/queries/store-product-manage-queries.ts`
-- [x] `GET /api/catalog/manage/products/{id}/upload-authorization` - `ProductCoverUpload.Function/Services/CatalogApiClient.cs`, `ProductMediaUpload.Function/Services/CatalogApiClient.cs`
-- [x] `PUT /api/catalog/manage/products/{id}/cover` - `ProductCoverUpload.Function/Services/CatalogApiClient.cs`
+- [x] `GET /api/catalog/manage/products/{id}/upload-authorization` - `ProductMediaUpload.Function/Services/CatalogApiClient.cs`
 - [x] `PUT /api/catalog/manage/products/{id}/medias` - `ProductMediaUpload.Function/Services/CatalogApiClient.cs`
 
 

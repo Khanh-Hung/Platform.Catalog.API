@@ -13,6 +13,10 @@ public sealed class SetProductMediasValidator : AbstractValidator<SetProductMedi
             .NotEmpty()
             .WithMessage("At least one media item is required.");
 
+        RuleFor(x => x.Request.Items.Count(item => item.IsPrimary))
+            .LessThanOrEqualTo(1)
+            .WithMessage("Only one media item can be marked as primary.");
+
         RuleForEach(x => x.Request.Items)
             .ChildRules(item =>
             {

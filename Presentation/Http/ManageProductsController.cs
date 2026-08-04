@@ -6,7 +6,6 @@ using BuildingBlocks.Responses;
 using Catalog.API.Application.Features.Products.Commands.ApproveByOwner;
 using Catalog.API.Application.Features.Products.Commands.Create;
 using Catalog.API.Application.Features.Products.Commands.Delete;
-using Catalog.API.Application.Features.Products.Commands.SetCover;
 using Catalog.API.Application.Features.Products.Commands.SetMedias;
 using Catalog.API.Application.Features.Products.Commands.Update;
 using Catalog.API.Application.Features.Products.Queries.AuthorizeUpload;
@@ -91,20 +90,6 @@ public sealed class ManageProductsController : ControllerBase
         CancellationToken cancellationToken)
     {
         var result = await _sender.Send(new AuthorizeProductUploadQuery(id), cancellationToken);
-        return result.ToActionResult();
-    }
-
-    /// <summary>
-    /// Sets product cover metadata.
-    /// </summary>
-    [HttpPut("{id:guid}/cover")]
-    public async Task<IActionResult> SetProductCover(
-        Guid id,
-        [FromBody] SetProductCoverRequest request,
-        CancellationToken cancellationToken)
-    {
-        var command = new SetProductCoverCommand(id, request);
-        var result = await _sender.Send(command, cancellationToken);
         return result.ToActionResult();
     }
 

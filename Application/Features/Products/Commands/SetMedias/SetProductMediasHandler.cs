@@ -34,7 +34,8 @@ public sealed class SetProductMediasHandler : ICommandHandler<SetProductMediasCo
                 false,
                 cancellationToken,
                 x => x.Category,
-                x => x.MediaFiles);
+                x => x.MediaFiles,
+                x => x.CoverImage!);
 
         if (productModel is null || productModel.Status == ProductStatus.Deleted)
             return Result<bool>.Failure(StatusCodes.Status404NotFound, "Product not found.");
@@ -75,8 +76,58 @@ public sealed class SetProductMediasHandler : ICommandHandler<SetProductMediasCo
             await _unitOfWork.GetRepository<ProductMediaModel>().AddAsync(media.ToPersistence(), cancellationToken);
         }
 
+        await SyncCoverFromPrimaryMediaAsync(product, productModel, command.Request.Items, cancellationToken);
+
         await _unitOfWork.SaveChangesAsync(cancellationToken);
 
         return Result<bool>.Success(true);
+    }
+
+    private async Task SyncCoverFromPrimaryMediaAsync(
+        Product product,
+        ProductModel productModel,
+        IReadOnlyCollection<SetProductMediaItemRequest> requestItems,
+        CancellationToken cancellationToken)
+    {
+        var requestedPrimaryIndex = requestItems
+            .Select((item, index) => new { item.IsPrimary, Index = index })
+            .FirstOrDefault(x => x.IsPrimary)
+            ?.Index;
+
+        var primaryMedia = requestedPrimaryIndex.HasValue
+            ? product.MediaFiles.ElementAtOrDefault(requestedPrimaryIndex.Value)
+            : product.MediaFiles.OrderBy(x => x.SortOrder).FirstOrDefault();
+
+        if (primaryMedia is null)
+            return;
+
+        if (product.CoverImage is null)
+        {
+            var coverImage = new ProductCoverImage(
+                product.Id,
+                primaryMedia.BlobName,
+                primaryMedia.ContainerName,
+                primaryMedia.FileName,
+                primaryMedia.ContentType,
+                primaryMedia.Size,
+                primaryMedia.AltText);
+
+            product.SetCoverImage(coverImage);
+            productModel.CoverImage = coverImage.ToPersistence();
+            await _unitOfWork.GetRepository<ProductCoverImageModel>().AddAsync(productModel.CoverImage, cancellationToken);
+            return;
+        }
+
+        product.CoverImage.UpdateMetadata(
+            primaryMedia.BlobName,
+            primaryMedia.ContainerName,
+            primaryMedia.FileName,
+            primaryMedia.ContentType,
+            primaryMedia.Size,
+            primaryMedia.AltText);
+
+        product.SetCoverImage(product.CoverImage);
+        productModel.CoverImage!.ApplyDomainState(product.CoverImage);
+        _unitOfWork.GetRepository<ProductCoverImageModel>().Update(productModel.CoverImage!);
     }
 }

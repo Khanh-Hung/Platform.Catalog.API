@@ -13,4 +13,5 @@ public sealed class SetProductMediaItemRequest
     public string ContentType { get; init; } = null!;
     public long Size { get; init; }
     public string AltText { get; init; } = null!;
+    public bool IsPrimary { get; init; }
 }
