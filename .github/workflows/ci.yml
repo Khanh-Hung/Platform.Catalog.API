@@ -19,6 +19,7 @@ permissions:
 jobs:
   build:
     # Reusable CI-CD workflow builds/tests the service and now pushes GHCR images from main.
+    # This file comment exists to retrigger CI when reusable dependencies change.
     uses: Platform-System/CI-CD/.github/workflows/build-dotnet.yml@main
     secrets: inherit
     with:
