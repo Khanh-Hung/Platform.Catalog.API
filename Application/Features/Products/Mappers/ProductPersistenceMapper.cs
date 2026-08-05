@@ -17,7 +17,6 @@ public static class ProductPersistenceMapper
             Price = product.Price,
             Stock = product.Stock,
             CategoryId = category.Id,
-            Category = category,
             StoreId = product.StoreId,
             Status = product.Status,
             PublishedAt = product.PublishedAt,
@@ -39,7 +38,6 @@ public static class ProductPersistenceMapper
         if (category is not null)
         {
             model.CategoryId = category.Id;
-            model.Category = category;
         }
     }
 
