@@ -29,7 +29,10 @@ public static class DependencyInjection
 
         services.AddDbContext<CatalogDbContext>(options =>
         {
-            options.UseNpgsql(connectionString);
+            options.UseNpgsql(connectionString, npgsqlOptions =>
+            {
+                npgsqlOptions.MigrationsAssembly(typeof(CatalogDbContext).Assembly.FullName);
+            });
         });
 
         services.AddScoped<BaseDbContext>(sp => sp.GetRequiredService<CatalogDbContext>());
